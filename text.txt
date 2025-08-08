@@ -1,1 +1,5 @@
 sunil
+
+git config --global user.email "sunilrampilla99@gmail.com"
+  git config --global user.name "sunilrampilla99-bit"
+
